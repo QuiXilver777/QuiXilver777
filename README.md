@@ -1,6 +1,6 @@
 # QuiXilver777
 
-Free, MIT-licensed developer tools for Solana, Base, Polymarket and n8n. Each tool has a live page and its source on GitHub.
+Free, MIT-licensed developer tools for Solana, Base, Ethereum, Polymarket and n8n. Each tool has a live page and its source on GitHub.
 
 ## Free tools
 
@@ -11,6 +11,7 @@ Free, MIT-licensed developer tools for Solana, Base, Polymarket and n8n. Each to
 | **splitkit-verify** | Verifier and EIP-5792 builder for one-tier Base USDC referral split payments, with replay and token-spoofing checks. | [Page](https://quixilver777.github.io/splitkit-verify/) · [Repo](https://github.com/QuiXilver777/splitkit-verify) |
 | **n8n-web3-compliance-workflows** | n8n workflows for OFAC sanctions screening, Solana/EVM RPC and wallet monitoring, and FDA / ClinicalTrials.gov change tracking. Core nodes only. | [Page](https://quixilver777.github.io/n8n-web3-compliance-workflows/) · [Repo](https://github.com/QuiXilver777/n8n-web3-compliance-workflows) |
 | **chain-route-compare** | Compares live cross-chain bridge and swap quotes for USDC, ETH and SOL across Ethereum, Base, Arbitrum, Optimism, Polygon and Solana. No wallet connection. | [Page](https://quixilver777.github.io/chain-route-compare/) · [Repo](https://github.com/QuiXilver777/chain-route-compare) |
+| **glamguard-preflight** | Scans Solidity, TypeScript, Python and config files for hardcoded gas assumptions that Ethereum's Glamsterdam upgrade (EIP-8037/8038, mainnet January 26, 2027) breaks, and simulates transactions under Osaka vs Amsterdam in `@ethereumjs/vm`. Ships as a CLI and a GitHub Action. | [Page](https://quixilver777.github.io/glamguard-preflight/) · [Repo](https://github.com/QuiXilver777/glamguard-preflight) |
 
 ## Optional Pro Kits
 
