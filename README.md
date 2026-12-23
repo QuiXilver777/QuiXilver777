@@ -12,6 +12,7 @@ Free, MIT-licensed developer tools for Solana, Base, Ethereum, Polymarket and n8
 | **n8n-web3-compliance-workflows** | n8n workflows for OFAC sanctions screening, Solana/EVM RPC and wallet monitoring, and FDA / ClinicalTrials.gov change tracking. Core nodes only. | [Page](https://quixilver777.github.io/n8n-web3-compliance-workflows/) · [Repo](https://github.com/QuiXilver777/n8n-web3-compliance-workflows) |
 | **chain-route-compare** | Compares live cross-chain bridge and swap quotes for USDC, ETH and SOL across Ethereum, Base, Arbitrum, Optimism, Polygon and Solana. No wallet connection. | [Page](https://quixilver777.github.io/chain-route-compare/) · [Repo](https://github.com/QuiXilver777/chain-route-compare) |
 | **glamguard-preflight** | Scans Solidity, TypeScript, Python and config files for hardcoded gas assumptions that Ethereum's Glamsterdam upgrade (EIP-8037/8038, mainnet January 26, 2027) breaks, and simulates transactions under Osaka vs Amsterdam in `@ethereumjs/vm`. Ships as a CLI and a GitHub Action. | [Page](https://quixilver777.github.io/glamguard-preflight/) · [Repo](https://github.com/QuiXilver777/glamguard-preflight) |
+| **7702shield-lite** | Scans Solidity, TypeScript, Python and config files for EIP-7702 delegation, EIP-5792 batching, Base USDC vs bridged USDbC, and payment replay-lock footguns. Ships as a CLI and a GitHub Action. | [Page](https://quixilver777.github.io/7702shield-lite/) · [Repo](https://github.com/QuiXilver777/7702shield-lite) |
 
 ## Optional Pro Kits
 
