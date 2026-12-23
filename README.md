@@ -20,6 +20,8 @@ Some tools have an optional paid kit with extra features (for example recorders,
 
 Each checkout also supports optional **one-tier referral links**: a buyer who arrives through someone's referral link pays a lower price, and the referrer receives a 35% share of that purchase in Base USDC in the same payment. Referrals are one level only, there is no fee to get a link, and nobody is paid for recruiting.
 
+Anyone can get referral links for all six paid kits, without buying anything, on the [Refer & Earn page](https://quixilver777.github.io/splitkit-verify/affiliates.html) ($10.00 to $41.65 USDC per referred sale).
+
 > **Disclosure:** If you share a referral link, say that you earn a commission if someone buys through it (FTC Endorsement Guides, 16 CFR Part 255).
 
 Nothing here is financial, legal or compliance advice.
